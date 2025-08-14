@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.webflow.io	TRUE	/	FALSE	1999999999	_cfuvid	NLX3nyEqP.e13fsWmfX3FbTm6h_uYe8X4rF9jO41W.M-1754409566371-0.0.1.1-604800000
+3d-impressao.webflow.io	TRUE	/	FALSE	1999999999	SameSite	None
+
